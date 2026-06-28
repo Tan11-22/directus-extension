@@ -66,6 +66,18 @@ export default defineInterface({
 			},
 		},
 		{
+			field: 'customCSSFile',
+			name: 'Custom CSS File (UUID)',
+			type: 'string',
+			meta: {
+				interface: 'input',
+				width: 'full',
+				options: {
+					placeholder: 'Enter the UUID of the custom CSS file from the library',
+				},
+			},
+		},
+		{
 			field: 'folder',
 			name: 'Upload Folder',
 			type: 'uuid',
